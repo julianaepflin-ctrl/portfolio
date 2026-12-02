@@ -183,7 +183,7 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: clamp(18px, 3.4vh, 38px);
+  gap: 8px;
   padding: 150px 30px 30px;
 }
 
@@ -333,7 +333,7 @@ body {
   color: #000;
   font-size: clamp(3.4rem, 8vw, 8rem);
   font-weight: 800;
-  line-height: 0.9;
+  line-height: 0.85;
 }
 
 .layout2__description {
@@ -432,7 +432,7 @@ body {
   color: #000;
   font-size: clamp(3.4rem, 8vw, 8rem);
   font-weight: 800;
-  line-height: 0.96;
+  line-height: 0.85;
 }
 
 .jessa__description {
@@ -559,7 +559,7 @@ body {
   color: #000;
   font-size: clamp(3.4rem, 8vw, 8rem);
   font-weight: 800;
-  line-height: 0.96;
+  line-height: 0.85;
 }
 
 .story__description {
@@ -1033,7 +1033,7 @@ body {
   color: #000;
   font-size: clamp(3.4rem, 8vw, 8rem);
   font-weight: 800;
-  line-height: 0.96;
+  line-height: 0.85;
 }
 
 .bestandesaufnahme__description {
@@ -1176,6 +1176,14 @@ body {
 
 .projects__preview-image[src="./Bestandesaufnahme7.svg"] {
   transform: translateY(10vh);
+}
+
+.home__name,
+.home__projects,
+.about__home,
+.about__projects,
+.projects__item {
+  font-size: 1.7rem;
 }
 
 @media (max-width: 700px) {
