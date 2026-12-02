@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <title>Meine Projekte — Julia Näpflin</title>
+    <meta name="description" content="Projekte von Julia Näpflin" />
+</head>
+
+<body>
+    <main class="projects">
+        <header class="projects__header">
+            <a class="about__home" href="./index.html">HOME</a>
+            <a class="home__name" href="./julia-naepflin.html" aria-label="Julia Näpflin">
+                JULIA<br />NÄPFLIN
+            </a>
+            <a class="home__projects" href="./projekte.html" aria-current="page">MEINE<br />PROJEKTE</a>
+        </header>
+
+        <nav class="projects__list" aria-label="Projekte">
+            <a class="projects__item" href="./bestandesaufnahme-font-design.html" data-image="../Bestandesaufnahme7.svg" data-alt="Grafische Bestandesaufnahme des Walkmans">
+                BESTANDESAUFNAHME WALKMAN
+            </a>
+            <a class="projects__item" href="./layout-2-fotografie.html" data-image="../Layout2-11.jpeg" data-alt="Foto aus der 24-Stunden-Fotogeschichte">
+                24 STUNDEN FOTOGRAFIE
+            </a>
+            <a class="projects__item" href="./jessa-novak.html" data-image="../Paris6.jpeg" data-alt="Buch Jessa Novak et le secret du passage in Paris">
+                JESSA NOVAK ET LE SECRET DU PASSAGE
+            </a>
+            <a class="projects__item" href="./pure-aqua.html" data-image="../PureAqua9.svg" data-alt="Pure Aqua Corporate Design">
+                PURE AQUA – CORPORATE DESIGN
+            </a>
+            <a class="projects__item" href="./prepress-siebdruck.html" data-image="../Prepress4.jpeg" data-alt="Gedruckte Prepress-Karten">PREPRESS/SIEBDRUCK</a>
+            <a class="projects__item" href="./weniger-schein-mehr-sein.html" data-image="../Blickwechsel-F4.jpeg" data-alt="Plakat aus dem Projekt Blickwechsel">WENIGER SCHEIN MEHR SEIN</a>
+            <a class="projects__item" href="./just-around-the-corner.html" data-image="../London2.jpeg" data-alt="Londoner Corner Shop aus dem Projekt Just Around the Corner">JUST AROUND THE CORNER</a>
+        </nav>
+
+        <figure class="projects__preview" aria-live="polite">
+            <img class="projects__preview-image" alt="" hidden />
+        </figure>
+    </main>
+
+    <script>
+        const projectButtons = document.querySelectorAll(".projects__item");
+        const previewImage = document.querySelector(".projects__preview-image");
+
+        projectButtons.forEach((button) => {
+            const clearPreview = () => {
+                previewImage.hidden = true;
+                previewImage.removeAttribute("src");
+                previewImage.alt = "";
+            };
+
+            const showPreview = () => {
+                if (button.dataset.image) {
+                    previewImage.src = button.dataset.image;
+                    previewImage.alt = button.dataset.alt || "";
+                    previewImage.hidden = false;
+                } else {
+                    clearPreview();
+                }
+            };
+
+            button.addEventListener("mouseenter", showPreview);
+            button.addEventListener("mouseleave", clearPreview);
+            button.addEventListener("focus", showPreview);
+            button.addEventListener("blur", clearPreview);
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <title>WENIGER SCHEIN MEHR SEIN — Julia Näpflin</title>
+</head>
+
+<body>
+    <main class="project-detail story-page weniger-page">
+        <header class="project-detail__header">
+            <a class="home__name" href="./julia-naepflin.html" aria-label="Julia Näpflin">JULIA<br />NÄPFLIN</a>
+            <a class="about__home" href="./index.html">HOME</a>
+            <a class="home__projects" href="./projekte.html">MEINE<br />PROJEKTE</a>
+        </header>
+        <section class="story__intro">
+            <h1 class="story__title">WENIGER<br />SCHEIN<br />MEHR SEIN</h1>
+            <p class="story__description">
+                In unserer Gesellschaft steht häufig die Frage im Mittelpunkt, wie wir auf andere wirken und welchen Eindruck wir nach aussen vermitteln. In meinem Projekt habe ich mich mit diesen Gedanken auseinandergesetzt und diese als Plakat umgesetzt. Die spitzen Formen erinnern an einen zerbrochenen Spiegel. Wenn das Image einbricht, kann der Mensch sein wahres Wesen zeigen. Dieses Konzept habe ich auch bei der Zeitung weitergeführt und die visuellen Teile mit einer Text-Konversation von zwei Freundinnen ergänzt.
+            </p>
+        </section>
+        <figure class="story__image story__hero weniger__hero">
+            <img src="../Blickwechsel-F4.jpeg" alt="Plakat aus dem Projekt Blickwechsel" />
+        </figure>
+        <div class="weniger__media-row">
+            <video class="weniger__video" autoplay muted loop playsinline aria-label="Hochformatiges Blickwechsel-Video">
+                <source src="../Naepflin_Julia_Blichwechselentwurf_2026.mp4" type="video/mp4" />
+            </video>
+            <div class="weniger__side-gallery" aria-label="Blickwechsel-Bilder">
+                <img src="../Blickwechsel5.jpeg" alt="Blickwechsel Bild 5" loading="lazy" />
+                <img src="../Blickwechsel6.jpeg" alt="Blickwechsel Bild 6" loading="lazy" />
+                <img src="../Blickwechsel7.jpeg" alt="Blickwechsel Bild 7" loading="lazy" />
+            </div>
+        </div>
+        <img class="story__image weniger__below-image" src="../Blickwechsel8.jpeg" alt="Blickwechsel-Projektbild" loading="lazy" />
+        <img class="story__image weniger__below-image weniger__below-image--right" src="../Blickwechsel13.jpeg" alt="Blickwechsel-Projektbild" loading="lazy" />
+    </main>
+    <script>
+        const video = document.querySelector(".weniger__video");
+        const gallery = document.querySelector(".weniger__side-gallery");
+
+        const matchGalleryHeightToVideo = () => {
+            if (video && gallery && video.getBoundingClientRect().height > 0) {
+                gallery.style.height = `${video.getBoundingClientRect().height}px`;
+            }
+        };
+
+        if (video && gallery) {
+            video.addEventListener("loadedmetadata", matchGalleryHeightToVideo);
+            window.addEventListener("resize", matchGalleryHeightToVideo);
+            new ResizeObserver(matchGalleryHeightToVideo).observe(video);
+            matchGalleryHeightToVideo();
+        }
+    </script>
+</body>
+
+</html>
