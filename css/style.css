@@ -466,7 +466,7 @@ body {
 }
 
 .jessa__hero img,
-.projects__preview-image[src="../Paris6.jpeg"] {
+.projects__preview-image[src="./Paris6.jpeg"] {
   object-position: center center;
   transform: translateX(2%) scale(1.3);
   transform-origin: center;
@@ -604,7 +604,7 @@ body {
 }
 
 .pure-aqua__hero img,
-.projects__preview-image[src="../PureAqua9.svg"] {
+.projects__preview-image[src="./PureAqua9.svg"] {
   display: block;
   width: 100%;
   height: 100%;
@@ -615,7 +615,7 @@ body {
 }
 
 .prepress__hero img,
-.projects__preview-image[src="../Prepress4.jpeg"] {
+.projects__preview-image[src="./Prepress4.jpeg"] {
   display: block;
   width: 100%;
   height: 100%;
@@ -723,7 +723,7 @@ body {
 }
 
 .weniger__hero img,
-.projects__preview-image[src="../Blickwechsel-F4.jpeg"] {
+.projects__preview-image[src="./Blickwechsel-F4.jpeg"] {
   display: block;
   width: 100%;
   height: 100%;
@@ -733,7 +733,7 @@ body {
 }
 
 .corner__hero img,
-.projects__preview-image[src="../London2.jpeg"] {
+.projects__preview-image[src="./London2.jpeg"] {
   display: block;
   width: 100%;
   height: 100%;
@@ -1165,7 +1165,7 @@ body {
   margin-bottom: -20px;
 }
 
-.projects__preview-image[src="../Bestandesaufnahme7.svg"] {
+.projects__preview-image[src="./Bestandesaufnahme7.svg"] {
   object-fit: contain;
   object-position: center 55%;
 }
@@ -1174,7 +1174,7 @@ body {
   transform: translate(15px, 10vh);
 }
 
-.projects__preview-image[src="../Bestandesaufnahme7.svg"] {
+.projects__preview-image[src="./Bestandesaufnahme7.svg"] {
   transform: translateY(10vh);
 }
 
