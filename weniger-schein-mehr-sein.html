@@ -24,36 +24,22 @@
         <figure class="story__image story__hero weniger__hero">
             <img src="./Blickwechsel-F4.jpeg" alt="Plakat aus dem Projekt Blickwechsel" />
         </figure>
-        <div class="weniger__media-row">
-            <video class="weniger__video" autoplay muted loop playsinline aria-label="Hochformatiges Blickwechsel-Video">
+        <figure class="weniger__full-image">
+            <img src="./Blickwechsel5.jpeg" alt="Blickwechsel-Doppelseite mit skizzierten Formen" loading="lazy" />
+        </figure>
+        <section class="weniger__image-pair" aria-label="Weitere Blickwechsel-Projektbilder">
+            <figure><img src="./Blickwechsel2.jpeg" alt="Blickwechsel-Doppelseite mit ausgeschnittenen Formen" loading="lazy" /></figure>
+            <figure><img src="./Blickwechsel7.jpeg" alt="Blickwechsel-Doppelseite mit grafischen Formen" loading="lazy" /></figure>
+        </section>
+        <figure class="weniger__full-image">
+            <img src="./Blickwechsel8.jpeg" alt="Blickwechsel-Doppelseite mit typografischen Formen" loading="lazy" />
+        </figure>
+        <figure class="weniger__video-frame">
+            <video class="weniger__video" autoplay muted loop playsinline aria-label="Animiertes Blickwechsel-Plakat">
                 <source src="./Naepflin_Julia_Blichwechselentwurf_2026.mp4" type="video/mp4" />
             </video>
-            <div class="weniger__side-gallery" aria-label="Blickwechsel-Bilder">
-                <img src="./Blickwechsel5.jpeg" alt="Blickwechsel Bild 5" loading="lazy" />
-                <img src="./Blickwechsel6.jpeg" alt="Blickwechsel Bild 6" loading="lazy" />
-                <img src="./Blickwechsel7.jpeg" alt="Blickwechsel Bild 7" loading="lazy" />
-            </div>
-        </div>
-        <img class="story__image weniger__below-image" src="./Blickwechsel8.jpeg" alt="Blickwechsel-Projektbild" loading="lazy" />
-        <img class="story__image weniger__below-image weniger__below-image--right" src="./Blickwechsel13.jpeg" alt="Blickwechsel-Projektbild" loading="lazy" />
+        </figure>
     </main>
-    <script>
-        const video = document.querySelector(".weniger__video");
-        const gallery = document.querySelector(".weniger__side-gallery");
-
-        const matchGalleryHeightToVideo = () => {
-            if (video && gallery && video.getBoundingClientRect().height > 0) {
-                gallery.style.height = `${video.getBoundingClientRect().height}px`;
-            }
-        };
-
-        if (video && gallery) {
-            video.addEventListener("loadedmetadata", matchGalleryHeightToVideo);
-            window.addEventListener("resize", matchGalleryHeightToVideo);
-            new ResizeObserver(matchGalleryHeightToVideo).observe(video);
-            matchGalleryHeightToVideo();
-        }
-    </script>
     <script src="./nav-scroll.js" defer></script>
 </body>
 

@@ -19,6 +19,7 @@ body {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 30px;
+  height: 100svh;
   min-height: 100svh;
   margin: 0;
   overflow: hidden;
@@ -610,7 +611,7 @@ body {
   height: 100%;
   object-fit: cover;
   object-position: center;
-  transform: translateX(3%) scale(2.6);
+  transform: translateX(8%) scale(2.6);
   transform-origin: center;
 }
 
@@ -1600,5 +1601,332 @@ body {
 @media (prefers-reduced-motion: reduce) {
   .site-nav {
     transition: none;
+  }
+}
+
+/* Pure Aqua: a sequence of framed marks, glacier image and logo studies. */
+.pure-aqua-page {
+  row-gap: 30px;
+}
+
+.pure-aqua-page .pure-aqua__hero {
+  background: #ededed;
+}
+
+.projects__preview-image[src="./PureAqua9.svg"] {
+  background: #ededed;
+}
+
+.pure-aqua__pair {
+  grid-column: 1 / 7;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  min-width: 0;
+  padding: 0;
+  background: #fff;
+}
+
+.pure-aqua__pair figure {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  min-height: 0;
+  height: 460px;
+  margin: 0;
+  padding: 30px;
+  overflow: hidden;
+  background: #ededed;
+}
+
+.pure-aqua__pair img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform: translateY(-5%);
+}
+
+.pure-aqua__pair--details img {
+  transform: translateY(-9%);
+}
+
+.pure-aqua__mountain {
+  grid-column: 1 / 7;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  margin: 0;
+  overflow: hidden;
+  background: #ededed;
+}
+
+.pure-aqua__mountain img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pure-aqua__main-mark {
+  grid-column: 1 / 7;
+  width: 100%;
+  height: min(90svh, 1100px);
+  margin: 0;
+  overflow: hidden;
+  background: #fff;
+}
+
+.pure-aqua__main-mark img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform: scale(1.6);
+}
+
+.pure-aqua__final {
+  grid-column: 1 / 7;
+  width: 100%;
+  height: 100svh;
+  margin: 0;
+  overflow: hidden;
+  background: #fff;
+}
+
+.pure-aqua__final img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.pure-aqua-page .pure-aqua__gallery {
+  grid-row: auto;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.pure-aqua-page .pure-aqua__gallery img {
+  aspect-ratio: 1 / 1;
+  padding: 18px;
+  background: #ededed;
+}
+
+@media (max-width: 700px) {
+  .pure-aqua__pair {
+    gap: 30px;
+  }
+
+  .pure-aqua__pair figure {
+    height: 45svh;
+    padding: 15px;
+  }
+
+  .pure-aqua__mountain {
+    aspect-ratio: 1.35 / 1;
+  }
+
+  .pure-aqua__main-mark {
+    height: 60svh;
+  }
+
+  .pure-aqua__final {
+    height: 100svh;
+  }
+}
+
+.weniger-page {
+  row-gap: 30px;
+  padding-bottom: 0;
+}
+
+.weniger__full-image {
+  grid-column: 1 / 7;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 5262 / 3508;
+  margin: 0;
+  overflow: hidden;
+  background: #fff;
+}
+
+.weniger__full-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.weniger__image-pair {
+  grid-column: 1 / 7;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 30px;
+  min-width: 0;
+}
+
+.weniger__image-pair figure {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  aspect-ratio: 5262 / 3508;
+  background: #fff;
+}
+
+.weniger__image-pair img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.weniger__video-frame {
+  grid-column: 1 / 7;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100svh;
+  margin: 0;
+  overflow: hidden;
+  background: #fff;
+}
+
+.weniger-page .weniger__video {
+  display: block;
+  width: auto;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100svh;
+  object-fit: contain;
+  background: #fff;
+}
+
+@media (max-width: 700px) {
+  .weniger__image-pair {
+    gap: 30px;
+  }
+
+  .weniger__video-frame {
+    height: 100svh;
+  }
+}
+
+.about__intro {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 30px;
+}
+
+.about__intro p {
+  margin: 0 0 1em;
+  color: #000;
+  font-size: clamp(0.7rem, 0.95vw, 1.125rem);
+  font-weight: 700;
+  line-height: 1.12;
+}
+
+.about__intro p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 700px) {
+  .about {
+    height: auto;
+    min-height: 100svh;
+    grid-template-rows: minmax(55svh, 70svh) auto;
+    gap: 30px;
+    overflow: visible;
+    padding-bottom: 30px;
+  }
+
+  .about__portrait {
+    grid-column: 1 / 7;
+    grid-row: 1;
+    height: 55svh;
+  }
+
+  .about__intro {
+    grid-column: 1 / 7;
+    grid-row: 2;
+  }
+
+  .about__intro p {
+    font-size: clamp(0.8rem, 3.5vw, 1.125rem);
+  }
+}
+
+.about {
+  height: 100svh;
+  min-height: 100svh;
+  grid-template-rows: 100svh;
+  overflow: hidden;
+}
+
+.about__intro {
+  justify-content: space-between;
+  min-height: 100svh;
+  padding: 150px 30px 30px;
+}
+
+.about__title {
+  margin: 0;
+}
+
+.about__intro h1.about__title {
+  font-size: clamp(3.4rem, 8vw, 8rem);
+  line-height: 0.85;
+}
+
+.about__copy p {
+  margin: 0 0 1em;
+  color: #000;
+  font-size: clamp(0.7rem, 0.95vw, 1.125rem);
+  font-weight: 700;
+  line-height: 1.12;
+}
+
+.about__copy p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 700px) {
+  .about {
+    height: 100svh;
+    min-height: 100svh;
+    grid-template-rows: 100svh;
+    gap: 0;
+    overflow: hidden;
+    padding-bottom: 0;
+  }
+
+  .about__intro {
+    grid-column: 1 / 7;
+    grid-row: 1;
+    min-height: 100svh;
+    justify-content: space-between;
+    padding: 130px 30px 30px;
+  }
+
+  .about__portrait {
+    grid-column: 1 / 7;
+    grid-row: 1;
+    z-index: 0;
+    height: 100svh;
+  }
+
+  .about__copy {
+    background: #fff;
+  }
+
+  .about__copy p {
+    font-size: clamp(0.8rem, 3.5vw, 1.125rem);
+  }
+
+  .about__intro h1.about__title {
+    font-size: clamp(3.4rem, 12vw, 8rem);
   }
 }
