@@ -2119,3 +2119,8 @@ body {
     font-size: clamp(3.4rem, 12vw, 8rem);
   }
 }
+
+.mail-link {
+  color: inherit;
+  text-decoration: none;
+}
